@@ -1,0 +1,38 @@
+{
+  "name": "ad-sl-today-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AD SL Today - a classified ads platform for Sri Lanka",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed:categories": "node scripts/seedCategories.js",
+    "seed:ad-levels": "node scripts/seedAdLevels.js",
+    "seed:demo-ads": "node scripts/seedDemoAds.js",
+    "seed:demo-ads:remove": "node scripts/seedDemoAds.js --remove"
+  },
+  "keywords": [
+    "classifieds",
+    "sri-lanka",
+    "express",
+    "mongodb"
+  ],
+  "author": "AD SL Today",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-validator": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.6.0",
+    "morgan": "^1.10.0",
+    "multer": "^2.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
